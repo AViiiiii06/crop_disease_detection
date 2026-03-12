@@ -1,0 +1,9 @@
+tensorflow
+numpy
+opencv-python
+matplotlib
+scikit-learn
+seaborn
+ultralytics 
+opencv-python
+ultralytics
